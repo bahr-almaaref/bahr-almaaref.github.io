@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بحر المعارف | الموسوعة العربية المبسّطة</title>
+<meta name="description" content="بحر المعارف موسوعة عربية: مقالات في تاريخ مصر والقانون والمحاسبة وملخصات الثانوية العامة، بمصادر واضحة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eaf0f4;--page:#fff;--ink:#202122;--mute:#54595d;--line:#a2a9b1;--soft:#eaecf0;--link:#1e4e8c;--head:#cedff2;--notebg:#fef6e7;--teal:#12807b;--hero:#123a66;--box:#f8f9fa}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0c141b;--page:#121e28;--ink:#e6eef2;--mute:#9bb0bf;--line:#2a3d4d;--soft:#1d2d3a;--link:#7fb0ee;--box:#182632;--head:#1f3a55;--notebg:#2a2412;--teal:#4cc3bb;--hero:#0a1a2c}
+:root[data-theme=dark] .card b{color:var(--ink)}
+#tg{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:10px;font-size:20px;line-height:1;padding:6px 10px;cursor:pointer}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Naskh Arabic",Tahoma,serif;font-size:19px;line-height:1.95}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+header{background:var(--hero);color:#fff;position:sticky;top:0;z-index:5}
+.top{display:flex;align-items:center;gap:14px;padding:10px 18px}
+.logo{font-size:27px;font-weight:700;color:#fff;white-space:nowrap;font-family:"Reem Kufi",sans-serif}
+.logo:hover{text-decoration:none}
+.sbox{flex:1;max-width:560px;margin-inline-start:auto;position:relative}
+.sbox input{width:100%;font:inherit;padding:8px 14px;border:0;border-radius:10px;background:var(--page);color:var(--ink)}
+.sbox input:focus{outline:3px solid #b8892b}
+#sug{position:absolute;inset-inline:0;top:100%;background:var(--page);border:1px solid var(--line);border-top:0;display:none;max-height:60vh;overflow:auto}
+#sug a{display:block;padding:8px 12px;color:var(--ink);border-bottom:1px solid var(--soft)}
+#sug a:hover{background:var(--soft);text-decoration:none}
+.wrap{display:flex;gap:0;align-items:flex-start}
+aside{width:210px;flex:none;padding:18px 14px;font-size:17px;position:sticky;top:76px}
+aside h4{margin:16px 0 4px;color:var(--mute);font-size:15px;border-bottom:1px solid var(--soft)}
+aside a{display:block;padding:5px 0}
+main{flex:1;min-width:0;background:var(--page);border:1px solid var(--line);border-radius:14px;margin:14px;padding:22px 30px 34px;min-height:80vh}
+h1,h2,h3{font-family:"Reem Kufi","Noto Naskh Arabic",sans-serif;font-weight:700;line-height:1.5}
+h1{font-size:34px;border-bottom:1px solid var(--line);margin:0 0 6px;padding-bottom:4px}
+h2{color:var(--teal);font-size:26px;border-bottom:1px solid var(--line);margin:26px 0 8px;padding-bottom:3px}
+.sub{color:var(--mute);font-size:16px;margin-bottom:12px}
+.tabs{display:flex;gap:2px;font-size:14px;border-bottom:1px solid var(--line);margin:-20px -28px 14px;padding:0 14px;background:var(--box)}
+.tabs span{padding:6px 12px;color:var(--mute)}.tabs .on{background:#fff;color:var(--ink);border:1px solid var(--line);border-bottom:0;margin-bottom:-1px}
+.info{float:left;width:260px;margin:4px 18px 12px 0;border:1px solid var(--line);background:var(--box);font-size:16px;line-height:1.7}
+.info caption,.info .t{display:block;background:#1e4e8c;color:#fff;text-align:center;font-weight:700;padding:6px}
+.info table{width:100%;border-collapse:collapse}
+.info td,.info th{padding:5px 8px;border-top:1px solid var(--soft);vertical-align:top;text-align:start}
+.info th{width:40%;color:var(--mute);font-weight:700}
+.toc{display:inline-block;border:1px solid var(--line);background:var(--box);padding:8px 18px 8px 14px;margin:8px 0 12px;font-size:16px;min-width:200px}
+.toc b{display:block;text-align:center}
+.toc ol{margin:4px 0 0;padding-inline-start:20px}
+.cats{clear:both;margin-top:28px;border:1px solid var(--line);background:var(--box);padding:6px 12px;font-size:16px}
+.refs{font-size:17px;padding-inline-start:24px}
+.box{border:1px solid var(--line);background:var(--box);padding:6px 14px 10px;margin-bottom:14px}
+.box h3{font-size:18px;background:var(--head);margin:-6px -14px 8px;padding:5px 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.banner{background:var(--hero);color:#fff;border-radius:14px;padding:26px 24px;margin-bottom:18px}
+.banner h1{border:0;font-size:36px;color:#fff;margin:0 0 4px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:18px}.card{display:block;background:var(--page);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:12px;padding:14px 18px;color:var(--ink)}.card:hover{text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.12)}.card .ic{font-size:28px;line-height:1.2}.card h3{font-size:22px;margin:4px 0 0}.card p{margin:2px 0 6px;color:var(--mute);font-size:16px;line-height:1.7}.card b{font-family:"Reem Kufi",sans-serif;font-size:15px;color:var(--c)}.card.soon{opacity:.7}
+.li{padding:6px 0;border-bottom:1px dotted var(--line)}
+.li small{color:var(--mute)}
+.note{border:1px solid #fc3;background:var(--notebg);padding:8px 12px;font-size:14px}
+footer{padding:16px;color:var(--mute);font-size:13px;text-align:center}
+@media(max-width:800px){.wrap{display:block}aside{width:auto;padding:8px 14px;border-bottom:1px solid var(--line);background:var(--page);display:flex;flex-wrap:wrap;gap:4px 16px}aside h4{display:none}main{padding:16px;margin:8px}aside{position:static}.cards{grid-template-columns:1fr}.banner h1{font-size:28px}.info{float:none;width:100%;margin:8px 0}.grid{grid-template-columns:1fr}.logo{font-size:18px}.top{gap:8px}}
+</style>
+</head>
+<body>
+<header><div class="top"><a class="logo" href="#/">بحر المعارف</a>
+<div class="sbox"><input id="q" type="search" placeholder="ابحث في بحر المعارف" autocomplete="off" aria-label="بحث"><div id="sug"></div></div><button id="tg" aria-label="تبديل الوضع الليلي" title="الوضع الليلي"></button></div></header>
+<div class="wrap">
+<aside id="side"></aside>
+<main id="app"></main>
+</div>
+<footer>بحر المعارف — موسوعة عربية مبسّطة. كل مقال يعبّر عن كاتبه وله مصادره.</footer>
+
+<script>
+const SITE="بحر المعارف";
+const SECTIONS=[
+{id:"history",name:"التاريخ",icon:"🏛️",color:"#b8892b",desc:"تاريخ مصر وحكامها وأحداثها",live:true},
+{id:"law",name:"القانون المبسّط",icon:"⚖️",color:"#1e4e8c",desc:"شرح عام لحقوق الناس",live:true},
+{id:"accounting",name:"المحاسبة",icon:"📊",color:"#12807b",desc:"مفاهيم مالية مبسّطة",live:true},
+{id:"thanaweya",name:"الثانوية العامة",icon:"🎓",color:"#7a5aa6",desc:"ملخصات حسب المنهج الرسمي",live:false}];
+
+/* لإضافة مقال: انسخ أي مقال وغيّر بياناته. info = صندوق المعلومات (اختياري) */
+const ARTICLES=[
+{id:"narmer",section:"history",title:"نعرمر",author:"فريق التحرير",updated:"2026",
+ summary:"ملك مصري قديم ارتبط اسمه بتوحيد مصر العليا والسفلى.",
+ info:[["الاسم","نعرمر"],["الفترة","قرابة 3100 ق.م"],["الدولة","مصر القديمة"],["أشهر آثاره","لوحة نعرمر"]],
+ lead:"<b>نعرمر</b> ملك مصري قديم يُنسب إليه توحيد مصر العليا ومصر السفلى في دولة واحدة قرابة عام 3100 ق.م، ويربطه كثير من المؤرخين بالملك الذي تذكره المصادر اليونانية باسم مينا.[1]",
+ body:`<h2>لوحة نعرمر</h2><p>من أهم الآثار الدالة على هذه الفترة لوحة نعرمر المصنوعة من الإردواز، وقد عُثر عليها في هيراكونبوليس. يظهر فيها الملك بتاجين: التاج الأبيض لمصر العليا والتاج الأحمر لمصر السفلى.[2]</p>
+<h2>أهمية التوحيد</h2><p>أسّس التوحيد لدولة مركزية استمرت حضارتها آلاف السنين، وتذكر الروايات التاريخية أن عاصمتها الأولى كانت ممفيس.</p>
+<h2>انظر أيضًا</h2><p><a href="#/a/mohamed-ali">محمد علي باشا</a></p>`,
+ sources:["مقال تجريبي لعرض شكل الموقع. يُراجَع ويُوثَّق بمراجع أكاديمية قبل النشر.","مرجع في تاريخ مصر القديمة (يُضاف لاحقًا)."],cats:["تاريخ مصر","مصر القديمة"]},
+{id:"mohamed-ali",section:"history",title:"محمد علي باشا",author:"فريق التحرير",updated:"2026",
+ summary:"والي مصر ومؤسس الأسرة العلوية وصاحب مشروع بناء الدولة الحديثة.",
+ info:[["الاسم","محمد علي باشا"],["فترة الحكم","1805 – 1848"],["الأسرة","العلوية"],["الدولة","مصر"]],
+ lead:"<b>محمد علي باشا</b> والي مصر ومؤسس الأسرة العلوية. تولى الحكم عام 1805 واستمر حتى 1848، ويُعدّ مؤسس مصر الحديثة.[1]",
+ body:`<h2>الوصول إلى الحكم</h2><p>تولى الحكم بعد اضطرابات أعقبت خروج الحملة الفرنسية من مصر.</p>
+<h2>أبرز أعماله</h2><p>أنشأ جيشًا حديثًا، وأرسل البعثات التعليمية إلى أوروبا، وشجّع الصناعة والزراعة، ووسّع زراعة القطن.[2]</p>
+<h2>القضاء على المماليك</h2><p>في عام 1811 قضى على نفوذ المماليك في حادثة القلعة، وبذلك انفرد بالسلطة.</p>
+<h2>انظر أيضًا</h2><p><a href="#/a/narmer">نعرمر</a></p>`,
+ sources:["مقال تجريبي لعرض شكل الموقع. يُراجَع ويُوثَّق بمراجع أكاديمية قبل النشر.","مرجع في تاريخ مصر الحديثة (يُضاف لاحقًا)."],cats:["تاريخ مصر","مصر الحديثة"]},
+{id:"budget",section:"accounting",title:"الميزانية الشخصية",author:"مصطفى",updated:"2026",
+ summary:"خطة مكتوبة لتنظيم الدخل والمصاريف والادخار.",
+ lead:"<b>الميزانية الشخصية</b> خطة مكتوبة توضح كم يكسب الشخص وكم ينفق وكم يدّخر خلال فترة محددة، وغالبًا شهر.[1]",
+ body:`<h2>الخطوات</h2><p>يُكتب الدخل الثابت أولًا، ثم المصاريف الأساسية كالإيجار والفواتير والطعام، ثم المصاريف المتغيرة، وما يتبقى يُخصَّص للادخار.</p>
+<h2>المراجعة</h2><p>تُراجَع الميزانية آخر كل شهر بمقارنة المخطط بالفعلي، فالفرق بينهما يكشف أين يذهب المال.</p>`,
+ sources:["مقال تجريبي. يكتبه المحاسب ويُراجَع قبل النشر."],cats:["محاسبة","تمويل شخصي"]},
+{id:"rent",section:"law",title:"عقد الإيجار",author:"فريق التحرير",updated:"2026",
+ summary:"نقاط عامة يجب الانتباه لها قبل توقيع أي عقد إيجار.",
+ lead:"<b>عقد الإيجار</b> اتفاق بين مالك ومستأجر لاستعمال وحدة مدة معينة مقابل أجرة.[1]",
+ body:`<h2>ما يجب مراجعته</h2><p>بيانات الطرفين، ووصف الوحدة، ومدة العقد، وقيمة الإيجار وموعد سداده، وحدود الزيادة إن وُجدت.</p>
+<h2>التوثيق</h2><p>يُنصح بالاحتفاظ بنسخة موقّعة من العقد وإيصالات السداد.</p>
+<div class="note">هذا شرح عام للتوعية وليس استشارة قانونية.</div>`,
+ sources:["مقال تجريبي. يُراجَع على القانون المدني وأحدث التشريعات قبل النشر."],cats:["قانون مدني"]}];
+
+const $=s=>document.querySelector(s),app=$("#app");
+const secName=id=>(SECTIONS.find(s=>s.id===id)||{}).name||"";
+const norm=t=>(t||"").replace(/[\u064B-\u0652\u0640]/g,"").replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").toLowerCase();
+const strip=h=>h.replace(/<[^>]+>/g," ");
+const find=q=>{q=norm(q.trim());return q?ARTICLES.filter(a=>norm(a.title+" "+a.summary+" "+strip(a.lead+a.body)).includes(q)):[]};
+const li=a=>`<div class="li"><a href="#/a/${a.id}">${a.title}</a> <small>— ${a.summary}</small></div>`;
+
+$("#side").innerHTML=`<a href="#/">الصفحة الرئيسية</a><a href="#/all">كل المقالات</a><a href="#/r">مقال عشوائي</a><h4>الأقسام</h4>`+SECTIONS.map(s=>`<a href="#/s/${s.id}">${s.name}</a>`).join("")+`<h4>للكتّاب</h4><a href="#/help">دليل الكتابة</a>`;
+
+const q=$("#q"),sug=$("#sug");
+q.addEventListener("input",()=>{const r=find(q.value).slice(0,6);sug.style.display=r.length?"block":"none";sug.innerHTML=r.map(a=>`<a href="#/a/${a.id}">${a.title}</a>`).join("")});
+q.addEventListener("keydown",e=>{if(e.key==="Enter"){location.hash="#/q/"+encodeURIComponent(q.value);sug.style.display="none"}});
+document.addEventListener("click",e=>{if(!e.target.closest(".sbox"))sug.style.display="none"});
+
+const root=document.documentElement;
+function setTheme(t){root.dataset.theme=t;try{localStorage.setItem("th",t)}catch(e){}$("#tg").textContent=t==="dark"?"☀️":"🌙"}
+let saved=null;try{saved=localStorage.getItem("th")}catch(e){}
+setTheme(saved||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light"));
+$("#tg").onclick=()=>setTheme(root.dataset.theme==="dark"?"light":"dark");
+
+function home(){
+ document.title=SITE+" | الموسوعة العربية المبسّطة";
+ const f=ARTICLES[0];
+ app.innerHTML=`<div class="banner"><h1>مرحبًا بك في ${SITE}</h1><div>موسوعة عربية مبسّطة تضم <b>${ARTICLES.length}</b> مقالات حاليًا، وتنمو مع كل مقال جديد.</div></div>
+ <div class="grid"><div class="box"><h3>مقال مميز</h3><p><a href="#/a/${f.id}"><b>${f.title}</b></a>: ${f.summary}</p></div>
+ <div class="box"><h3>هل تعلم؟</h3><ul style="margin:0;padding-inline-start:20px"><li>أن توحيد مصر يُنسب إلى الملك <a href="#/a/narmer">نعرمر</a>؟</li><li>أن <a href="#/a/mohamed-ali">محمد علي</a> أرسل البعثات التعليمية إلى أوروبا؟</li></ul></div></div>
+ <h2 style="margin-top:6px">الأقسام</h2><div class="cards">${SECTIONS.map(s=>`<a class="card ${s.live?"":"soon"}" style="--c:${s.color}" href="#/s/${s.id}"><div class="ic">${s.icon}</div><h3>${s.name}</h3><p>${s.desc}</p><b>${s.live?ARTICLES.filter(a=>a.section===s.id).length+" مقال":"قريبًا"}</b></a>`).join("")}</div>
+ <div class="box"><h3>أحدث المقالات</h3>${ARTICLES.map(li).join("")}</div>`;
+}
+function section(id){
+ const s=SECTIONS.find(x=>x.id===id);if(!s)return nf();
+ document.title=s.name+" | "+SITE;const l=ARTICLES.filter(a=>a.section===id);
+ app.innerHTML=`<h1>تصنيف: ${s.name}</h1><div class="sub">${s.desc}</div>${l.length?l.map(li).join(""):`<div class="note">هذا القسم قيد الإعداد.</div>`}`;
+}
+function article(id){
+ const a=ARTICLES.find(x=>x.id===id);if(!a)return nf();
+ document.title=a.title+" | "+SITE;
+ const hs=[...a.body.matchAll(/<h2>(.*?)<\/h2>/g)].map(m=>m[1]);
+ let n=0;const body=a.body.replace(/<h2>/g,()=>`<h2 id="h${n++}">`);
+ const info=a.info?`<div class="info"><span class="t">${a.title}</span><table>${a.info.map(r=>`<tr><th>${r[0]}</th><td>${r[1]}</td></tr>`).join("")}</table></div>`:"";
+ const toc=hs.length>1?`<div class="toc"><b>المحتويات</b><ol>${hs.map((h,i)=>`<li><a href="#" data-t="h${i}">${h}</a></li>`).join("")}</ol></div>`:"";
+ app.innerHTML=`
+ <h1>${a.title}</h1><div class="sub">من ${SITE}، الموسوعة العربية المبسّطة · القسم: <a href="#/s/${a.section}">${secName(a.section)}</a></div>
+ ${info}<p>${a.lead}</p>${toc}${body}
+ <h2>المصادر</h2><ol class="refs">${a.sources.map(x=>`<li>${x}</li>`).join("")}</ol>
+ <div class="cats"><b>تصنيفات:</b> ${a.cats.join(" | ")}</div>
+ <div class="sub" style="margin-top:10px">كتبه: ${a.author} · آخر تحديث: ${a.updated}</div>`;
+ app.querySelectorAll("[data-t]").forEach(l=>l.onclick=e=>{e.preventDefault();document.getElementById(l.dataset.t).scrollIntoView({behavior:"smooth"})});
+}
+function search(t){
+ document.title="بحث | "+SITE;const r=find(t);
+ app.innerHTML=`<h1>نتائج البحث: ${t}</h1>${r.length?r.map(li).join(""):`<div class="note">لا توجد نتائج. جرّب كلمة أخرى.</div>`}`;
+}
+function help(){
+ document.title="دليل الكتابة | "+SITE;
+ app.innerHTML=`<h1>دليل الكتابة</h1><ol><li>اكتب بصياغتك ولا تنسخ من مواقع أو كتب.</li><li>ابدأ بفقرة تعريف قصيرة ثم عناوين فرعية.</li><li>اذكر مصادر كل معلومة.</li><li>اكتب اسمك على المقال.</li><li>في القانون: شرح عام وليس استشارة.</li></ol>`;
+}
+function nf(){app.innerHTML=`<h1>الصفحة غير موجودة</h1><p><a href="#/">الصفحة الرئيسية</a></p>`}
+function route(){
+ const p=location.hash.split("/"),t=p[1],id=p[2];window.scrollTo(0,0);
+ if(t==="s")section(id);else if(t==="a")article(id);
+ else if(t==="all"){document.title="كل المقالات | "+SITE;app.innerHTML=`<h1>كل المقالات</h1>${ARTICLES.map(li).join("")}`}
+ else if(t==="r")location.replace("#/a/"+ARTICLES[Math.floor(Math.random()*ARTICLES.length)].id);
+ else if(t==="q")search(decodeURIComponent(id||""));else if(t==="help")help();else home();
+}
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
