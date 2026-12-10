@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إضافة مقال | بحر المعارف</title>
+<meta name="description" content="صفحة داخلية لإضافة مقال جديد إلى موقع بحر المعارف، غير مرتبطة بقائمة الموقع.">
+<link rel="canonical" href="https://bahr-almaaref.github.io/add.html">
+<meta name="theme-color" content="#123a66">
+<meta name="robots" content="noindex,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="بحر المعارف">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="إضافة مقال | بحر المعارف">
+<meta property="og:description" content="صفحة داخلية لإضافة مقال جديد إلى موقع بحر المعارف، غير مرتبطة بقائمة الموقع.">
+<meta property="og:url" content="https://bahr-almaaref.github.io/add.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="%23123a66"/><text x="50" y="50" font-size="58" text-anchor="middle" dominant-baseline="central" fill="%23ffffff" font-family="sans-serif">%D8%A8</text></svg>'>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<style>
+
+:root{--bg:#eaf0f4;--page:#fff;--ink:#202122;--mute:#54595d;--line:#a2a9b1;--soft:#eaecf0;--link:#1e4e8c;--head:#cedff2;--notebg:#fef6e7;--teal:#12807b;--hero:#123a66;--box:#f8f9fa}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0c141b;--page:#121e28;--ink:#e6eef2;--mute:#9bb0bf;--line:#2a3d4d;--soft:#1d2d3a;--link:#7fb0ee;--box:#182632;--head:#1f3a55;--notebg:#2a2412;--teal:#4cc3bb;--hero:#0a1a2c}
+:root[data-theme=dark] .card b{color:var(--ink)}
+#tg{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:10px;font-size:20px;line-height:1;padding:6px 10px;cursor:pointer}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Naskh Arabic",Tahoma,serif;font-size:19px;line-height:1.95}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+header{background:var(--hero);color:#fff;position:sticky;top:0;z-index:5}
+.top{display:flex;align-items:center;gap:14px;padding:10px 18px}
+.logo{font-size:27px;font-weight:700;color:#fff;white-space:nowrap;font-family:"Reem Kufi",sans-serif}
+.logo:hover{text-decoration:none}
+.sbox{flex:1;max-width:560px;margin-inline-start:auto;position:relative}
+.sbox input{width:100%;font:inherit;padding:8px 14px;border:0;border-radius:10px;background:var(--page);color:var(--ink)}
+.sbox input:focus{outline:3px solid #b8892b}
+.wrap{display:flex;gap:0;align-items:flex-start}
+aside{width:210px;flex:none;padding:18px 14px;font-size:17px;position:sticky;top:76px}
+aside h4{margin:16px 0 4px;color:var(--mute);font-size:15px;border-bottom:1px solid var(--soft)}
+aside a{display:block;padding:5px 0}
+main{flex:1;min-width:0;background:var(--page);border:1px solid var(--line);border-radius:14px;margin:14px;padding:22px 30px 34px;min-height:80vh}
+h1,h2,h3{font-family:"Reem Kufi","Noto Naskh Arabic",sans-serif;font-weight:700;line-height:1.5}
+h1{font-size:34px;border-bottom:1px solid var(--line);margin:0 0 6px;padding-bottom:4px}
+h2{color:var(--teal);font-size:26px;border-bottom:1px solid var(--line);margin:26px 0 8px;padding-bottom:3px}
+.sub{color:var(--mute);font-size:16px;margin-bottom:12px}
+.tabs{display:flex;gap:2px;font-size:14px;border-bottom:1px solid var(--line);margin:-20px -28px 14px;padding:0 14px;background:var(--box)}
+.tabs span{padding:6px 12px;color:var(--mute)}.tabs .on{background:#fff;color:var(--ink);border:1px solid var(--line);border-bottom:0;margin-bottom:-1px}
+.info{float:left;width:260px;margin:4px 18px 12px 0;border:1px solid var(--line);background:var(--box);font-size:16px;line-height:1.7}
+.info caption,.info .t{display:block;background:#1e4e8c;color:#fff;text-align:center;font-weight:700;padding:6px}
+.info table{width:100%;border-collapse:collapse}
+.info td,.info th{padding:5px 8px;border-top:1px solid var(--soft);vertical-align:top;text-align:start}
+.info th{width:40%;color:var(--mute);font-weight:700}
+.toc{display:inline-block;border:1px solid var(--line);background:var(--box);padding:8px 18px 8px 14px;margin:8px 0 12px;font-size:16px;min-width:200px}
+.toc b{display:block;text-align:center}
+.toc ol{margin:4px 0 0;padding-inline-start:20px}
+.cats{clear:both;margin-top:28px;border:1px solid var(--line);background:var(--box);padding:6px 12px;font-size:16px}
+.refs{font-size:17px;padding-inline-start:24px}
+.box{border:1px solid var(--line);background:var(--box);padding:6px 14px 10px;margin-bottom:14px}
+.box h3{font-size:18px;background:var(--head);margin:-6px -14px 8px;padding:5px 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.banner{background:var(--hero);color:#fff;border-radius:14px;padding:26px 24px;margin-bottom:18px}
+.banner h1{border:0;font-size:36px;color:#fff;margin:0 0 4px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:18px}.card{display:block;background:var(--page);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:12px;padding:14px 18px;color:var(--ink)}.card:hover{text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.12)}.card .ic{font-size:28px;line-height:1.2}.card h3{font-size:22px;margin:4px 0 0}.card p{margin:2px 0 6px;color:var(--mute);font-size:16px;line-height:1.7}.card b{font-family:"Reem Kufi",sans-serif;font-size:15px;color:var(--c)}.card.soon{opacity:.7}
+.li{padding:6px 0;border-bottom:1px dotted var(--line)}
+.li small{color:var(--mute)}
+.note{border:1px solid #fc3;background:var(--notebg);padding:8px 12px;font-size:14px}
+footer{padding:16px;color:var(--mute);font-size:13px;text-align:center}
+@media(max-width:800px){.wrap{display:block}aside{width:auto;padding:8px 14px;border-bottom:1px solid var(--line);background:var(--page);display:flex;flex-wrap:wrap;gap:4px 16px}aside h4{display:none}main{padding:16px;margin:8px}aside{position:static}.cards{grid-template-columns:1fr}.banner h1{font-size:28px}.info{float:none;width:100%;margin:8px 0}.grid{grid-template-columns:1fr}.logo{font-size:18px}.top{gap:8px}}
+form.sbox{margin-top:0;margin-bottom:0;margin-inline-start:auto}
+aside a.on{color:var(--ink);font-weight:700}
+h2[id]{scroll-margin-top:84px}
+.crumbs{font-size:15px;color:var(--mute);margin:0 0 8px;line-height:1.6}
+.crumbs a{color:var(--mute)}
+.crumbs .sep{margin:0 4px}
+.rel{margin-top:26px}
+.rel .li:last-child{border-bottom:0}
+.empty{color:var(--mute)}
+.btn{font:inherit;background:#1e4e8c;color:#fff;border:0;border-radius:10px;padding:8px 22px;cursor:pointer}
+.btn:hover{background:#163a68}
+.btn:disabled{opacity:.55;cursor:default}
+.btn.ghost{background:transparent;color:var(--link);border:1px solid var(--line)}
+.btn.ghost:hover{background:var(--soft)}
+details{border:1px solid var(--line);background:var(--page);padding:6px 14px;margin:10px 0;font-size:16px}
+summary{cursor:pointer;font-weight:700;padding:4px 0}
+details ol,details ul{font-size:16px;line-height:1.9;padding-inline-start:22px}
+.log{font-size:15px;line-height:1.7;margin-top:8px}
+.msg{padding:3px 0;border-bottom:1px dotted var(--line)}
+.msg.ok{color:var(--teal)}
+.msg.err{color:#b02a2a}
+.msg.warn{color:#8a6d00}
+code{background:var(--soft);padding:1px 5px;border-radius:5px;font-size:15px}
+textarea,input[type=text],input[type=password],select{font-family:inherit;max-width:100%}
+label{font-weight:700}
+
+.logo{flex:none}</style>
+</head>
+<body class="pg">
+<header><div class="top"><a class="logo" href="index.html">بحر المعارف</a>
+<form class="sbox" action="search.html" method="get" role="search"><input id="q" name="q" type="search" placeholder="ابحث في بحر المعارف" autocomplete="off" aria-label="بحث"></form><button id="tg" type="button" aria-label="تبديل الوضع الليلي" title="الوضع الليلي">🌙</button></div></header>
+<div class="wrap">
+<aside id="side">
+<a href="index.html">الصفحة الرئيسية</a>
+<a href="all.html">كل المقالات</a>
+<h4>الأقسام</h4>
+<a href="history.html">التاريخ</a>
+<a href="law.html">القانون المبسّط</a>
+<a href="accounting.html">المحاسبة</a>
+<a href="thanaweya.html">الثانوية العامة</a>
+<h4>للكتّاب</h4>
+<a href="help.html">دليل الكتابة</a>
+<a href="join.html">انضم للكتّاب</a>
+</aside>
+<main id="app">
+
+<h1>إضافة مقال جديد</h1>
+<div class="sub">اكتب المقال هنا، وهيظهر على الموقع كلينك مستقل زي <code>bahr-almaaref.github.io/narmer.html</code>. الصفحة دي مش مربوطة في قائمة الموقع ومش بتظهر في جوجل.</div>
+
+<div class="box" id="setup">
+<h3>الإعداد (مرة واحدة)</h3>
+<p>عشان الصفحة تقدر ترفع المقال على جيت هاب، محتاجة توكن من حسابك. التوكن ده بيتخزن في المتصفح ده بس، ومحدش بيشوفه غيرك.</p>
+<details>
+<summary>إزاي تعمل التوكن — خطوة بخطوة</summary>
+<ol>
+<li>افتح github.com من المتصفح وسجّل الدخول.</li>
+<li>من صورتك فوق على اليمين: <b>Settings</b>، وبعدين في آخر القائمة على الشمال <b>Developer settings</b>.</li>
+<li><b>Personal access tokens</b> ← <b>Fine-grained tokens</b> ← <b>Generate new token</b>.</li>
+<li>اكتب اسم أي حاجة (مثلاً <code>bahr editor</code>)، واختار مدة (<code>Expiration</code>) ٩٠ يوم أو أكتر.</li>
+<li>تحت <b>Repository access</b> اختار <b>Only select repositories</b>، وبعدين اختار <code>bahr-almaaref.github.io</code>.</li>
+<li>تحت <b>Permissions</b> ← <b>Repository permissions</b> ← دور على <b>Contents</b> واختار <b>Read and write</b>. مش محتاج أي صلاحية تانية.</li>
+<li>دوس <b>Generate token</b>، وانسخ التوكن (بيبدأ بـ <code>github_pat_</code>). هيظهر مرة واحدة بس، فانسخه على طول.</li>
+<li>الصقه في الخانة اللي تحت ودوس <b>حفظ التوكن</b>.</li>
+</ol>
+<p class="note">متشاركش التوكن مع حد، وأي حد ياخده يقدر يعدل في مستودعك. لو حسيت إنه اتكشف، امسحه من جيت هاب واعمل واحد جديد.</p>
+</details>
+<div id="tokrow">
+<p><label for="tok">التوكن</label><br><input id="tok" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_..." style="width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px"></p>
+<p><label for="repo">المستودع</label><br><input id="repo" type="text" spellcheck="false" style="width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px"></p>
+<p><button type="button" class="btn" id="save-tok">حفظ التوكن</button> <span id="tokmsg" class="sub"></span></p>
+</div>
+<p id="tokok" hidden><button type="button" class="btn ghost" id="del-tok">مسح التوكن من المتصفح</button> <span class="sub">التوكن محفوظ في المتصفح ده.</span></p>
+</div>
+
+<div class="box">
+<h3>المقال</h3>
+<p><label for="f-title">عنوان المقال</label><br><input id="f-title" type="text" style="width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px"></p>
+<p><label for="f-section">القسم</label><br><select id="f-section" style="width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px"><option value="history" selected>التاريخ</option><option value="law">القانون المبسّط</option><option value="accounting">المحاسبة</option><option value="thanaweya">الثانوية العامة</option></select></p>
+<p><label for="f-slug">لينك المقال (بالحروف الإنجليزية)</label><br><input id="f-slug" type="text" spellcheck="false" placeholder="narmer" style="width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px"><br><span class="sub" id="urlhint"></span></p>
+<p><label for="f-summary">ملخص قصير (بيظهر في القوائم وفي وصف جوجل)</label><br><input id="f-summary" type="text" style="width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px"> <span class="sub" id="scount">0 / 160</span></p>
+<p><label for="f-body">نص المقال</label><br><textarea id="f-body" rows="14" style="width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;line-height:1.8"></textarea><br>
+<span class="sub">سيب سطر فاضي بين كل فقرة والتانية. وأي سطر تبدأه بـ <code>##</code> يبقى عنوان فرعي، زي: <code>## نشأته</code>. أول فقرة بتظهر كبداية المقال.</span></p>
+<p><label for="f-sources">المصادر (كل مصدر في سطر)</label><br><textarea id="f-sources" rows="3" style="width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px"></textarea><br><span class="sub">اكتب المصدر اللي اعتمدت عليه فعلًا. لو مفيش، سيبها فاضية.</span></p>
+<p><label for="f-cats">تصنيفات (بينها فاصلة)</label><br><input id="f-cats" type="text" placeholder="تاريخ مصر، مصر القديمة" style="width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px"></p>
+<p><label for="f-author">اسم الكاتب</label><br><input id="f-author" type="text" value="فريق التحرير" style="width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px"></p>
+<p><button type="button" class="btn" id="go">انشر المقال</button> <button type="button" class="btn ghost" id="prev">معاينة</button></p>
+<p id="status" class="sub"></p>
+<div id="log" class="log"></div>
+</div>
+
+</main>
+<script>
+
+var CSS = "\n:root{--bg:#eaf0f4;--page:#fff;--ink:#202122;--mute:#54595d;--line:#a2a9b1;--soft:#eaecf0;--link:#1e4e8c;--head:#cedff2;--notebg:#fef6e7;--teal:#12807b;--hero:#123a66;--box:#f8f9fa}\n:root[data-theme=dark]{color-scheme:dark;--bg:#0c141b;--page:#121e28;--ink:#e6eef2;--mute:#9bb0bf;--line:#2a3d4d;--soft:#1d2d3a;--link:#7fb0ee;--box:#182632;--head:#1f3a55;--notebg:#2a2412;--teal:#4cc3bb;--hero:#0a1a2c}\n:root[data-theme=dark] .card b{color:var(--ink)}\n#tg{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:10px;font-size:20px;line-height:1;padding:6px 10px;cursor:pointer}\n*{box-sizing:border-box}\nbody{margin:0;background:var(--bg);color:var(--ink);font-family:\"Noto Naskh Arabic\",Tahoma,serif;font-size:19px;line-height:1.95}\na{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}\nheader{background:var(--hero);color:#fff;position:sticky;top:0;z-index:5}\n.top{display:flex;align-items:center;gap:14px;padding:10px 18px}\n.logo{font-size:27px;font-weight:700;color:#fff;white-space:nowrap;font-family:\"Reem Kufi\",sans-serif}\n.logo:hover{text-decoration:none}\n.sbox{flex:1;max-width:560px;margin-inline-start:auto;position:relative}\n.sbox input{width:100%;font:inherit;padding:8px 14px;border:0;border-radius:10px;background:var(--page);color:var(--ink)}\n.sbox input:focus{outline:3px solid #b8892b}\n.wrap{display:flex;gap:0;align-items:flex-start}\naside{width:210px;flex:none;padding:18px 14px;font-size:17px;position:sticky;top:76px}\naside h4{margin:16px 0 4px;color:var(--mute);font-size:15px;border-bottom:1px solid var(--soft)}\naside a{display:block;padding:5px 0}\nmain{flex:1;min-width:0;background:var(--page);border:1px solid var(--line);border-radius:14px;margin:14px;padding:22px 30px 34px;min-height:80vh}\nh1,h2,h3{font-family:\"Reem Kufi\",\"Noto Naskh Arabic\",sans-serif;font-weight:700;line-height:1.5}\nh1{font-size:34px;border-bottom:1px solid var(--line);margin:0 0 6px;padding-bottom:4px}\nh2{color:var(--teal);font-size:26px;border-bottom:1px solid var(--line);margin:26px 0 8px;padding-bottom:3px}\n.sub{color:var(--mute);font-size:16px;margin-bottom:12px}\n.tabs{display:flex;gap:2px;font-size:14px;border-bottom:1px solid var(--line);margin:-20px -28px 14px;padding:0 14px;background:var(--box)}\n.tabs span{padding:6px 12px;color:var(--mute)}.tabs .on{background:#fff;color:var(--ink);border:1px solid var(--line);border-bottom:0;margin-bottom:-1px}\n.info{float:left;width:260px;margin:4px 18px 12px 0;border:1px solid var(--line);background:var(--box);font-size:16px;line-height:1.7}\n.info caption,.info .t{display:block;background:#1e4e8c;color:#fff;text-align:center;font-weight:700;padding:6px}\n.info table{width:100%;border-collapse:collapse}\n.info td,.info th{padding:5px 8px;border-top:1px solid var(--soft);vertical-align:top;text-align:start}\n.info th{width:40%;color:var(--mute);font-weight:700}\n.toc{display:inline-block;border:1px solid var(--line);background:var(--box);padding:8px 18px 8px 14px;margin:8px 0 12px;font-size:16px;min-width:200px}\n.toc b{display:block;text-align:center}\n.toc ol{margin:4px 0 0;padding-inline-start:20px}\n.cats{clear:both;margin-top:28px;border:1px solid var(--line);background:var(--box);padding:6px 12px;font-size:16px}\n.refs{font-size:17px;padding-inline-start:24px}\n.box{border:1px solid var(--line);background:var(--box);padding:6px 14px 10px;margin-bottom:14px}\n.box h3{font-size:18px;background:var(--head);margin:-6px -14px 8px;padding:5px 14px}\n.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}\n.banner{background:var(--hero);color:#fff;border-radius:14px;padding:26px 24px;margin-bottom:18px}\n.banner h1{border:0;font-size:36px;color:#fff;margin:0 0 4px}\n.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:18px}.card{display:block;background:var(--page);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:12px;padding:14px 18px;color:var(--ink)}.card:hover{text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.12)}.card .ic{font-size:28px;line-height:1.2}.card h3{font-size:22px;margin:4px 0 0}.card p{margin:2px 0 6px;color:var(--mute);font-size:16px;line-height:1.7}.card b{font-family:\"Reem Kufi\",sans-serif;font-size:15px;color:var(--c)}.card.soon{opacity:.7}\n.li{padding:6px 0;border-bottom:1px dotted var(--line)}\n.li small{color:var(--mute)}\n.note{border:1px solid #fc3;background:var(--notebg);padding:8px 12px;font-size:14px}\nfooter{padding:16px;color:var(--mute);font-size:13px;text-align:center}\n@media(max-width:800px){.wrap{display:block}aside{width:auto;padding:8px 14px;border-bottom:1px solid var(--line);background:var(--page);display:flex;flex-wrap:wrap;gap:4px 16px}aside h4{display:none}main{padding:16px;margin:8px}aside{position:static}.cards{grid-template-columns:1fr}.banner h1{font-size:28px}.info{float:none;width:100%;margin:8px 0}.grid{grid-template-columns:1fr}.logo{font-size:18px}.top{gap:8px}}\nform.sbox{margin-top:0;margin-bottom:0;margin-inline-start:auto}\naside a.on{color:var(--ink);font-weight:700}\nh2[id]{scroll-margin-top:84px}\n.crumbs{font-size:15px;color:var(--mute);margin:0 0 8px;line-height:1.6}\n.crumbs a{color:var(--mute)}\n.crumbs .sep{margin:0 4px}\n.rel{margin-top:26px}\n.rel .li:last-child{border-bottom:0}\n.empty{color:var(--mute)}\n.btn{font:inherit;background:#1e4e8c;color:#fff;border:0;border-radius:10px;padding:8px 22px;cursor:pointer}\n.btn:hover{background:#163a68}\n.btn:disabled{opacity:.55;cursor:default}\n.btn.ghost{background:transparent;color:var(--link);border:1px solid var(--line)}\n.btn.ghost:hover{background:var(--soft)}\ndetails{border:1px solid var(--line);background:var(--page);padding:6px 14px;margin:10px 0;font-size:16px}\nsummary{cursor:pointer;font-weight:700;padding:4px 0}\ndetails ol,details ul{font-size:16px;line-height:1.9;padding-inline-start:22px}\n.log{font-size:15px;line-height:1.7;margin-top:8px}\n.msg{padding:3px 0;border-bottom:1px dotted var(--line)}\n.msg.ok{color:var(--teal)}\n.msg.err{color:#b02a2a}\n.msg.warn{color:#8a6d00}\ncode{background:var(--soft);padding:1px 5px;border-radius:5px;font-size:15px}\ntextarea,input[type=text],input[type=password],select{font-family:inherit;max-width:100%}\nlabel{font-weight:700}\n";
+var SECTIONS = [{"id": "history", "name": "التاريخ"}, {"id": "law", "name": "القانون المبسّط"}, {"id": "accounting", "name": "المحاسبة"}, {"id": "thanaweya", "name": "الثانوية العامة"}];
+var SITE = "\u0628\u062d\u0631 \u0627\u0644\u0645\u0639\u0627\u0631\u0641";
+var BASE = "https://bahr-almaaref.github.io/";
+var DEFREPO = "bahr-almaaref/bahr-almaaref.github.io";
+var $ = function (s) { return document.querySelector(s); };
+
+function esc(s) {
+  return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+  });
+}
+function b64u(s) {
+  var bytes = new TextEncoder().encode(s), out = "", CH = 0x8000;
+  for (var i = 0; i < bytes.length; i += CH) {
+    out += String.fromCharCode.apply(null, bytes.subarray(i, i + CH));
+  }
+  return btoa(out);
+}
+function unb64u(b) {
+  var bin = atob(String(b).replace(/\s/g, "")), bytes = new Uint8Array(bin.length);
+  for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new TextDecoder().decode(bytes);
+}
+function say(msg, kind) {
+  var li = document.createElement("div");
+  li.className = "msg" + (kind ? " " + kind : "");
+  li.textContent = msg;
+  $("#log").appendChild(li);
+  $("#log").scrollTop = 1e9;
+}
+
+/* ---------------- token + repo ---------------- */
+function getToken() { try { return localStorage.getItem("ghpat") || ""; } catch (e) { return ""; } }
+function setToken(t) { try { t ? localStorage.setItem("ghpat", t) : localStorage.removeItem("ghpat"); } catch (e) {} }
+function repo() { try { return localStorage.getItem("ghrepo") || DEFREPO; } catch (e) { return DEFREPO; } }
+function setRepo(r) { try { r ? localStorage.setItem("ghrepo", r) : localStorage.removeItem("ghrepo"); } catch (e) {} }
+
+async function gh(method, path, body) {
+  var r = await fetch("https://api.github.com/repos/" + repo() + path, {
+    method: method,
+    headers: {
+      "Authorization": "Bearer " + getToken(),
+      "Accept": "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28"
+    },
+    body: body ? JSON.stringify(body) : undefined
+  });
+  var t = await r.text(), j = null;
+  try { j = t ? JSON.parse(t) : null; } catch (e) {}
+  if (!r.ok) {
+    var err = new Error((j && j.message) || ("HTTP " + r.status));
+    err.status = r.status;
+    throw err;
+  }
+  return j;
+}
+var BRANCH = "main";
+async function getFile(path) {
+  try {
+    return await gh("GET", "/contents/" + path + "?ref=" + encodeURIComponent(BRANCH));
+  } catch (e) {
+    if (e.status === 404) return null;
+    throw e;
+  }
+}
+async function putFile(path, text, message, sha) {
+  var body = { message: message, content: b64u(text), branch: BRANCH };
+  if (sha) body.sha = sha;
+  return gh("PUT", "/contents/" + path, body);
+}
+
+/* ---------------- text -> html ---------------- */
+function parseBody(text) {
+  var blocks = String(text).replace(/\r/g, "").split(/\n[ \t]*\n/), heads = [], out = [], n = 0;
+  blocks.forEach(function (b) {
+    b = b.trim();
+    if (!b) return;
+    if (b.indexOf("## ") === 0) {
+      var t = b.slice(3).trim();
+      heads.push(t);
+      out.push('<h2 id="h' + (n++) + '">' + esc(t) + "</h2>");
+    } else if (/^[-*] /.test(b)) {
+      out.push("<ul>" + b.split(/\n/).map(function (l) {
+        return "<li>" + esc(l.replace(/^[-*] /, "").trim()) + "</li>";
+      }).join("") + "</ul>");
+    } else {
+      out.push("<p>" + esc(b).replace(/\n/g, " ") + "</p>");
+    }
+  });
+  return { html: out.join("\n"), heads: heads };
+}
+function splitLead(text) {
+  var parts = String(text).replace(/\r/g, "").trim().split(/\n[ \t]*\n/);
+  if (!parts.length) return { lead: "", rest: "" };
+  var first = parts[0].trim();
+  if (first.indexOf("## ") === 0) return { lead: "", rest: text };
+  return { lead: first.replace(/\n/g, " "), rest: parts.slice(1).join("\n\n") };
+}
+
+/* ---------------- page builder ---------------- */
+function asideHtml(active) {
+  var out = ['<aside id="side">'];
+  [["index.html", "\u0627\u0644\u0635\u0641\u062d\u0629 \u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629", "home"],
+   ["all.html", "\u0643\u0644 \u0627\u0644\u0645\u0642\u0627\u0644\u0627\u062a", "all"]].forEach(function (x) {
+    out.push('<a href="' + x[0] + '"' + (active === x[2] ? ' class="on"' : "") + ">" + x[1] + "</a>");
+  });
+  out.push("<h4>\u0627\u0644\u0623\u0642\u0633\u0627\u0645</h4>");
+  SECTIONS.forEach(function (s) {
+    out.push('<a href="' + s.id + '.html"' + (active === s.id ? ' class="on"' : "") + ">" + esc(s.name) + "</a>");
+  });
+  out.push("<h4>\u0644\u0644\u0643\u062a\u0651\u0627\u0628</h4>");
+  out.push('<a href="help.html"' + (active === "help" ? ' class="on"' : "") + ">\u062f\u0644\u064a\u0644 \u0627\u0644\u0643\u062a\u0627\u0628\u0629</a>");
+  out.push('<a href="join.html"' + (active === "join" ? ' class="on"' : "") + ">\u0627\u0646\u0636\u0645 \u0644\u0644\u0643\u062a\u0651\u0627\u0628</a>");
+  out.push("</aside>");
+  return out.join("\n");
+}
+var THEME = "(function(){var r=document.documentElement,t=document.getElementById(\"tg\");" +
+  "function set(x){r.dataset.theme=x;try{localStorage.setItem(\"th\",x)}catch(o){}" +
+  "t.textContent=(x===\"dark\")?\"\\u2600\\ufe0f\":\"\\ud83c\\udf19\";}" +
+  "var s=null;try{s=localStorage.getItem(\"th\")}catch(o){}" +
+  "set(s||(window.matchMedia&&matchMedia(\"(prefers-color-scheme:dark)\").matches?\"dark\":\"light\"));" +
+  "t.onclick=function(){set(r.dataset.theme===\"dark\"?\"light\":\"dark\")};})();";
+
+function buildPage(d) {
+  var url = BASE + d.slug + ".html";
+  var sec = SECTIONS.filter(function (s) { return s.id === d.section; })[0] || { id: "history", name: "" };
+  var body = parseBody(d.rest);
+  var toc = "";
+  if (body.heads.length > 1) {
+    toc = '<div class="toc"><b>\u0627\u0644\u0645\u062d\u062a\u0648\u064a\u0627\u062a</b><ol>' +
+      body.heads.map(function (h, i) { return '<li><a href="#h' + i + '">' + esc(h) + "</a></li>"; }).join("") +
+      "</ol></div>";
+  }
+  var refs = d.sources.length
+    ? "<h2>\u0627\u0644\u0645\u0635\u0627\u062f\u0631</h2><ol class=\"refs\">" +
+      d.sources.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ol>"
+    : "";
+  var cats = d.cats.length
+    ? '<div class="cats"><b>\u062a\u0635\u0646\u064a\u0641\u0627\u062a:</b> ' +
+      d.cats.map(esc).join(" | ") + "</div>"
+    : "";
+  var rel = d.related.length
+    ? '<div class="box rel"><h3>\u0645\u0642\u0627\u0644\u0627\u062a \u0623\u062e\u0631\u0649</h3>' +
+      d.related.map(function (a) {
+        return '<div class="li"><a href="' + a.href + '">' + esc(a.title) + "</a> <small>&mdash; " + esc(a.summary) + "</small></div>";
+      }).join("") + "</div>"
+    : "";
+  var ld = {
+    "@context": "https://schema.org", "@type": "Article",
+    headline: d.title, description: d.summary, inLanguage: "ar",
+    mainEntityOfPage: { "@type": "WebPage", "@id": url }, url: url,
+    author: { "@type": "Person", name: d.author },
+    publisher: { "@type": "Organization", name: SITE, url: BASE },
+    dateModified: d.today, articleSection: sec.name,
+    keywords: d.cats.join(", ")
+  };
+  var T = "<" + "script>";
+  var TS = "<" + "/script>";
+  var out = [];
+  out.push("<!doctype html>");
+  out.push('<html lang="ar" dir="rtl">');
+  out.push("<head>");
+  out.push('<meta charset="utf-8">');
+  out.push('<meta name="viewport" content="width=device-width,initial-scale=1">');
+  out.push("<title>" + esc(d.title + " | " + SITE) + "</title>");
+  out.push('<meta name="description" content="' + esc(d.summary) + '">');
+  out.push('<link rel="canonical" href="' + url + '">');
+  out.push('<meta name="theme-color" content="#123a66">');
+  out.push('<meta property="og:type" content="article">');
+  out.push('<meta property="og:site_name" content="' + esc(SITE) + '">');
+  out.push('<meta property="og:locale" content="ar_AR">');
+  out.push('<meta property="og:title" content="' + esc(d.title + " | " + SITE) + '">');
+  out.push('<meta property="og:description" content="' + esc(d.summary) + '">');
+  out.push('<meta property="og:url" content="' + url + '">');
+  out.push('<meta name="twitter:card" content="summary">');
+  out.push('<link rel="preconnect" href="https://fonts.googleapis.com">');
+  out.push('<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>');
+  out.push('<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">');
+  out.push("<style>" + CSS + "</style>");
+  out.push('<script type="application/ld+json">' + "\n" + JSON.stringify(ld, null, 1) + "\n" + TS);
+  out.push("</head>");
+  out.push('<body class="pg">');
+  out.push('<header><div class="top"><a class="logo" href="index.html">' + esc(SITE) + "</a>");
+  out.push('<form class="sbox" action="search.html" method="get" role="search"><input id="q" name="q" type="search" placeholder="\u0627\u0628\u062d\u062b \u0641\u064a \u0628\u062d\u0631 \u0627\u0644\u0645\u0639\u0627\u0631\u0641" autocomplete="off" aria-label="\u0628\u062d\u062b"></form><button id="tg" type="button" aria-label="\u062a\u0628\u062f\u064a\u0644 \u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u0644\u064a\u0644\u064a" title="\u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u0644\u064a\u0644\u064a">\ud83c\udf19</button></div></header>');
+  out.push('<div class="wrap">');
+  out.push(asideHtml(sec.id));
+  out.push('<main id="app">');
+  out.push('<nav class="crumbs" aria-label="\u0645\u0633\u0627\u0631 \u0627\u0644\u062a\u0635\u0641\u062d"><a href="index.html">\u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629</a><span class="sep">\u203a</span><a href="' + sec.id + '.html">' + esc(sec.name) + '</a><span class="sep">\u203a</span><span>' + esc(d.title) + "</span></nav>");
+  out.push("<h1>" + esc(d.title) + "</h1>");
+  out.push('<div class="sub">\u0645\u0646 ' + esc(SITE) + "\u060c \u0627\u0644\u0645\u0648\u0633\u0648\u0639\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0627\u0644\u0645\u0628\u0633\u0651\u0637\u0629 \u00b7 \u0627\u0644\u0642\u0633\u0645: <a href=\"" + sec.id + '.html">' + esc(sec.name) + "</a></div>");
+  if (d.lead) out.push("<p>" + esc(d.lead) + "</p>");
+  if (toc) out.push(toc);
+  if (body.html) out.push(body.html);
+  if (refs) out.push(refs);
+  if (cats) out.push(cats);
+  out.push('<div class="sub" style="margin-top:10px">\u0643\u062a\u0628\u0647: ' + esc(d.author) + " \u00b7 \u0622\u062e\u0631 \u062a\u062d\u062f\u064a\u062b: " + d.year + "</div>");
+  if (rel) out.push(rel);
+  out.push("</main>");
+  out.push("</div>");
+  out.push("<footer>" + esc(SITE) + " \u2014 \u0645\u0648\u0633\u0648\u0639\u0629 \u0639\u0631\u0628\u064a\u0629 \u0645\u0628\u0633\u0651\u0637\u0629. \u0643\u0644 \u0645\u0642\u0627\u0644 \u064a\u0639\u0628\u0651\u0631 \u0639\u0646 \u0643\u0627\u062a\u0628\u0647 \u0648\u0644\u0647 \u0645\u0635\u0627\u062f\u0631\u0647.</footer>");
+  out.push(T + THEME + TS);
+  out.push("</body>");
+  out.push("</html>");
+  return out.join("\n") + "\n";
+}
+
+/* ---------------- listing updates ---------------- */
+function rowHtml(d) {
+  return '<div class="li"><a href="' + d.slug + '.html">' + esc(d.title) + "</a> <small>&mdash; " + esc(d.summary) + "</small></div>";
+}
+function insertAt(html, marker, row) {
+  var i = html.indexOf(marker);
+  if (i < 0) return null;
+  return html.slice(0, i + marker.length) + "\n" + row + "\n" + html.slice(i + marker.length);
+}
+function bump(html, key) {
+  var re = new RegExp("<!--n:" + key + "-->\\s*(\\d+)\\s*<!--/n-->");
+  if (!re.test(html)) return html;
+  return html.replace(re, function (m, n) {
+    return "<!--n:" + key + "-->" + (parseInt(n, 10) + 1) + "<!--/n-->";
+  });
+}
+function fixCard(html, secId) {
+  var re = new RegExp('(<a class="card[^"]*"[^>]*href="' + secId + '\\.html"[\\s\\S]*?<\\/a>)');
+  return html.replace(re, function (block) {
+    return block.replace('class="card soon"', 'class="card"')
+      .replace('<b>\u0642\u0631\u064a\u0628\u064b\u0627</b>', '<b><!--n:' + secId + '-->1<!--/n--> \u0645\u0642\u0627\u0644</b>');
+  });
+}
+function dropEmptyNote(html) {
+  return html.replace(/\s*<div class="note">[\s\S]*?\u0642\u064a\u062f \u0627\u0644\u0625\u0639\u062f\u0627\u062f[\s\S]*?<\/div>/, "");
+}
+
+/* ---------------- form ---------------- */
+function readForm() {
+  var title = $("#f-title").value.trim();
+  var summary = $("#f-summary").value.trim();
+  var bodyText = $("#f-body").value.trim();
+  var sources = $("#f-sources").value.split(/\n/).map(function (s) { return s.trim(); }).filter(Boolean);
+  var cats = $("#f-cats").value.split(/[,\u060c]/).map(function (s) { return s.trim(); }).filter(Boolean);
+  var author = $("#f-author").value.trim() || "\u0641\u0631\u064a\u0642 \u0627\u0644\u062a\u062d\u0631\u064a\u0631";
+  var slug = ($("#f-slug").value.trim() || "").toLowerCase().replace(/[^a-z0-9-]/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
+  var errs = [];
+  if (title.length < 2) errs.push("\u0627\u0643\u062a\u0628 \u0639\u0646\u0648\u0627\u0646 \u0627\u0644\u0645\u0642\u0627\u0644.");
+  if (summary.length < 10) errs.push("\u0627\u0643\u062a\u0628 \u0645\u0644\u062e\u0635\u064b\u0627 \u0642\u0635\u064a\u0631\u064b\u0627 (\u0633\u0637\u0631 \u0623\u0648 \u0633\u0637\u0631\u064a\u0646).");
+  if (bodyText.length < 80) errs.push("\u0646\u0635 \u0627\u0644\u0645\u0642\u0627\u0644 \u0642\u0635\u064a\u0631 \u062c\u062f\u064b\u0627\u060c \u0627\u0643\u062a\u0628 \u0639\u0644\u0649 \u0627\u0644\u0623\u0642\u0644 \u0641\u0642\u0631\u0629 \u0643\u0627\u0645\u0644\u0629.");
+  if (!slug) errs.push("\u0627\u0643\u062a\u0628 \u0644\u064a\u0646\u0643 \u0627\u0644\u0645\u0642\u0627\u0644 \u0628\u0627\u0644\u062d\u0631\u0648\u0641 \u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a\u0629 (\u0645\u062b\u0644: narmer).");
+  var lp = splitLead(bodyText);
+  return {
+    ok: errs.length === 0, errs: errs,
+    title: title, summary: summary, slug: slug, section: $("#f-section").value,
+    author: author, sources: sources, cats: cats,
+    lead: lp.lead, rest: lp.rest, today: new Date().toISOString().slice(0, 10),
+    year: String(new Date().getFullYear()),
+    related: RELATED.filter(function (a) { return a.href !== slug + ".html"; })
+  };
+}
+function preview() {
+  var d = readForm();
+  if (!d.ok) { $("#status").textContent = d.errs.join(" "); return; }
+  var html = buildPage(d);
+  var url = URL.createObjectURL(new Blob([html], { type: "text/html;charset=utf-8" }));
+  window.open(url, "_blank");
+  $("#status").textContent = "\u0627\u0644\u0645\u0639\u0627\u064a\u0646\u0629 \u0641\u062a\u062d\u062a \u0641\u064a \u062a\u0628\u0648\u064a\u0628 \u062c\u062f\u064a\u062f. \u0627\u0644\u0644\u064a\u0646\u0643\u0627\u062a \u062f\u0627\u062e\u0644 \u0627\u0644\u0645\u0639\u0627\u064a\u0646\u0629 \u0645\u0634 \u0628\u062a\u0634\u062a\u063a\u0644.";
+}
+async function publish() {
+  $("#log").innerHTML = "";
+  $("#status").textContent = "";
+  var d = readForm();
+  if (!d.ok) { $("#status").textContent = d.errs.join(" "); return; }
+  if (!getToken()) { $("#status").textContent = "\u0627\u062d\u0641\u0638 \u0627\u0644\u062a\u0648\u0643\u0646 \u0623\u0648\u0644\u064b\u0627."; return; }
+  var btn = $("#go");
+  btn.disabled = true;
+  try {
+    say("\u0628\u062a\u0623\u0643\u062f \u0645\u0646 \u0627\u0644\u0645\u0633\u062a\u0648\u062f\u0639...");
+    var info = await gh("GET", "");
+    BRANCH = info.default_branch || "main";
+    var page = buildPage(d);
+    var path = d.slug + ".html";
+    var exists = await getFile(path);
+    if (exists) {
+      if (!confirm("\u0641\u064a\u0647 \u0645\u0642\u0627\u0644 \u0628\u0627\u0644\u0644\u064a\u0646\u0643 \u062f\u0647 \u0628\u0627\u0644\u0641\u0639\u0644. \u062a\u0633\u062a\u0628\u062f\u0644\u0647\u061f")) {
+        say("\u062a\u0645 \u0627\u0644\u0625\u0644\u063a\u0627\u0621.", "warn");
+        return;
+      }
+    }
+    say("\u0628\u062a\u0631\u0641\u0639 \u0635\u0641\u062d\u0629 \u0627\u0644\u0645\u0642\u0627\u0644...");
+    await putFile(path, page, "\u0645\u0642\u0627\u0644 \u062c\u062f\u064a\u062f: " + d.title, exists ? exists.sha : null);
+    say("\u0627\u0644\u0645\u0642\u0627\u0644 \u0627\u062a\u0631\u0641\u0639: " + path, "ok");
+
+    var row = rowHtml(d);
+    var jobs = [
+      ["index.html", "<!--ARTLIST:latest-->", "total", true],
+      ["all.html", "<!--ARTLIST:all-->", "total", true],
+      [d.section + ".html", "<!--ARTLIST:section-->", d.section, false]
+    ];
+    for (var i = 0; i < jobs.length; i++) {
+      var j = jobs[i];
+      try {
+        var f = await getFile(j[0]);
+        if (!f) { say("\u0645\u0644\u0641 " + j[0] + " \u0645\u0634 \u0645\u0648\u062c\u0648\u062f \u0641\u064a \u0627\u0644\u0645\u0633\u062a\u0648\u062f\u0639\u060c \u062a\u062e\u0637\u064a\u062a\u0647.", "warn"); continue; }
+        var html = unb64u(f.content);
+        if (html.indexOf(d.slug + '.html') > -1) { say(j[0] + ": \u0627\u0644\u0645\u0642\u0627\u0644 \u0645\u0636\u0627\u0641 \u0628\u0627\u0644\u0641\u0639\u0644.", "warn"); continue; }
+        var next = insertAt(html, j[1], row);
+        if (next === null) { say(j[0] + ": \u0645\u0644\u0642\u064a\u062a\u0634 \u0645\u0643\u0627\u0646 \u0627\u0644\u0625\u0636\u0627\u0641\u0629\u060c \u062a\u062e\u0637\u064a\u062a\u0647.", "warn"); continue; }
+        next = bump(next, j[2]);
+        if (j[3]) { next = bump(next, d.section); next = fixCard(next, d.section); }
+        next = dropEmptyNote(next);
+        await putFile(j[0], next, "\u0625\u0636\u0627\u0641\u0629 \u0645\u0642\u0627\u0644: " + d.title, f.sha);
+        say(j[0] + ": \u0627\u062a\u062d\u062f\u0651\u062b", "ok");
+      } catch (e) {
+        say(j[0] + ": \u0641\u0634\u0644 \u2014 " + e.message, "err");
+      }
+    }
+    try {
+      var sf = await getFile("sitemap.xml");
+      if (sf) {
+        var sm = unb64u(sf.content);
+        if (sm.indexOf(d.slug + '.html') > -1) { say("sitemap.xml: \u0645\u0648\u062c\u0648\u062f \u0628\u0627\u0644\u0641\u0639\u0644.", "warn"); }
+        else {
+          var line = "  <url><loc>" + BASE + d.slug + ".html</loc><lastmod>" + d.today +
+            "</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>";
+          var i2 = sm.indexOf("<!--ARTURLS-->");
+          if (i2 > -1) {
+            sm = sm.slice(0, i2) + line + "\n" + sm.slice(i2);
+            await putFile("sitemap.xml", sm, "\u0625\u0636\u0627\u0641\u0629 " + d.slug + " \u0644\u062e\u0631\u064a\u0637\u0629 \u0627\u0644\u0645\u0648\u0642\u0639", sf.sha);
+            say("sitemap.xml: \u0627\u062a\u062d\u062f\u0651\u062b", "ok");
+          } else { say("sitemap.xml: \u0645\u0644\u0642\u064a\u062a\u0634 \u0645\u0643\u0627\u0646 \u0627\u0644\u0625\u0636\u0627\u0641\u0629.", "warn"); }
+        }
+      } else { say("sitemap.xml \u0645\u0634 \u0645\u0648\u062c\u0648\u062f \u0641\u064a \u0627\u0644\u0645\u0633\u062a\u0648\u062f\u0639.", "warn"); }
+    } catch (e) {
+      say("sitemap.xml: \u0641\u0634\u0644 \u2014 " + e.message, "err");
+    }
+    say("\u062e\u0644\u0635. \u0627\u0644\u0645\u0648\u0642\u0639 \u0628\u064a\u062a\u062d\u062f\u0651\u062b \u062e\u0644\u0627\u0644 \u062f\u0642\u064a\u0642\u0629 \u062a\u0642\u0631\u064a\u0628\u064b\u0627: " + BASE + d.slug + ".html", "ok");
+    $("#status").innerHTML = '\u0627\u0644\u0645\u0642\u0627\u0644 \u0627\u062a\u0646\u0634\u0631. <a href="' + BASE + d.slug + '.html" target="_blank" rel="noopener">\u0627\u0641\u062a\u062d \u0627\u0644\u0645\u0642\u0627\u0644</a>';
+  } catch (e) {
+    var m = e.message || String(e);
+    if (e.status === 401) m = "\u0627\u0644\u062a\u0648\u0643\u0646 \u063a\u0644\u0637 \u0623\u0648 \u0627\u0646\u062a\u0647\u062a \u0635\u0644\u0627\u062d\u064a\u062a\u0647 (401).";
+    if (e.status === 403) m = "\u0627\u0644\u062a\u0648\u0643\u0646 \u0645\u0634 \u0645\u0623\u0630\u0648\u0646 \u0644\u0644\u0643\u062a\u0627\u0628\u0629 \u0641\u064a \u0627\u0644\u0645\u0633\u062a\u0648\u062f\u0639 (403). \u062a\u0623\u0643\u062f \u0645\u0646 \u0635\u0644\u0627\u062d\u064a\u0629 Contents: Read and write.";
+    if (e.status === 404) m = "\u0627\u0644\u0645\u0633\u062a\u0648\u062f\u0639 \u0645\u0634 \u0645\u0648\u062c\u0648\u062f \u0623\u0648 \u0627\u0644\u062a\u0648\u0643\u0646 \u0645\u0634 \u0645\u0623\u0630\u0648\u0646 \u0644\u0647 (404).";
+    say("\u0648\u0642\u0641: " + m, "err");
+    $("#status").textContent = m;
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+/* ---------------- slug helper ---------------- */
+var TR = { "\u0627": "a", "\u0623": "a", "\u0625": "e", "\u0622": "a", "\u0628": "b", "\u062a": "t", "\u062b": "th",
+  "\u062c": "g", "\u062d": "h", "\u062e": "kh", "\u062f": "d", "\u0630": "z", "\u0631": "r", "\u0632": "z",
+  "\u0633": "s", "\u0634": "sh", "\u0635": "s", "\u0636": "d", "\u0637": "t", "\u0638": "z", "\u0639": "a",
+  "\u063a": "gh", "\u0641": "f", "\u0642": "q", "\u0643": "k", "\u0644": "l", "\u0645": "m", "\u0646": "n",
+  "\u0647": "h", "\u0648": "w", "\u064a": "y", "\u0649": "a", "\u0629": "a", "\u0626": "e", "\u0621": "",
+  "\u0624": "o" };
+function suggest() {
+  var t = $("#f-title").value.trim();
+  if (!t) return;
+  var s = t.split("").map(function (c) {
+    return TR[c] !== undefined ? TR[c] : (/[a-zA-Z0-9]/.test(c) ? c.toLowerCase() : "-");
+  }).join("");
+  s = s.replace(/-+/g, "-").replace(/^-|-$/g, "");
+  if (!s) s = "maqal-" + new Date().toISOString().slice(0, 10).replace(/-/g, "");
+  $("#f-slug").value = s;
+  urlHint();
+}
+function urlHint() {
+  var s = $("#f-slug").value.trim().replace(/[^a-z0-9-]/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
+  $("#urlhint").textContent = BASE + (s || "link") + ".html";
+}
+
+/* ---------------- init ---------------- */
+var RELATED = [];
+async function loadRelated() {
+  try {
+    var r = await fetch("all.html", { cache: "no-store" });
+    var html = await r.text();
+    var re = /<div class="li"><a href="([^"]+\.html)">([^<]+)<\/a> <small>&mdash; ([^<]*)<\/small><\/div>/g, m;
+    while ((m = re.exec(html))) RELATED.push({ href: m[1], title: m[2], summary: m[3] });
+  } catch (e) {}
+}
+function init() {
+  var t = getToken();
+  if (t) { $("#tok").value = t; $("#tokrow").hidden = true; $("#tokok").hidden = false; }
+  $("#repo").value = repo();
+  $("#save-tok").onclick = function () {
+    var v = $("#tok").value.trim();
+    if (v.length < 20) { $("#tokmsg").textContent = "\u0627\u0644\u062a\u0648\u0643\u0646 \u0642\u0635\u064a\u0631 \u062c\u062f\u064b\u0627\u060c \u062a\u0623\u0643\u062f \u0625\u0646\u0643 \u0646\u0633\u062e\u062a\u0647 \u0643\u0627\u0645\u0644."; return; }
+    setToken(v); setRepo($("#repo").value.trim() || DEFREPO);
+    $("#tokmsg").textContent = "\u0627\u062a\u062d\u0641\u0638 \u0641\u064a \u0627\u0644\u0645\u062a\u0635\u0641\u062d \u062f\u0647.";
+    $("#tokrow").hidden = true; $("#tokok").hidden = false;
+  };
+  $("#del-tok").onclick = function () {
+    if (!confirm("\u062a\u0645\u0633\u062d \u0627\u0644\u062a\u0648\u0643\u0646 \u0645\u0646 \u0627\u0644\u0645\u062a\u0635\u0641\u062d\u061f")) return;
+    setToken(""); $("#tok").value = ""; $("#tokrow").hidden = false; $("#tokok").hidden = true;
+    $("#tokmsg").textContent = "\u0627\u062a\u0645\u0633\u062d.";
+  };
+  $("#f-title").addEventListener("blur", function () { if (!$("#f-slug").value.trim()) suggest(); });
+  $("#f-slug").addEventListener("input", urlHint);
+  $("#f-summary").addEventListener("input", function () {
+    $("#scount").textContent = $("#f-summary").value.trim().length + " / 160";
+  });
+  $("#prev").onclick = preview;
+  $("#go").onclick = publish;
+  loadRelated().then(urlHint);
+}
+document.addEventListener("DOMContentLoaded", init);
+
+</script>
+</div>
+<footer>بحر المعارف — موسوعة عربية مبسّطة. كل مقال يعبّر عن كاتبه وله مصادره.</footer>
+<script>(function(){var r=document.documentElement,t=document.getElementById("tg");
+function set(x){r.dataset.theme=x;try{localStorage.setItem("th",x)}catch(o){}t.textContent=(x==="dark")?"\u2600\ufe0f":"\ud83c\udf19";t.title=(x==="dark")?"\u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u0646\u0647\u0627\u0631\u064a":"\u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u0644\u064a\u0644\u064a";}
+var s=null;try{s=localStorage.getItem("th")}catch(o){}
+set(s||(window.matchMedia&&matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light"));
+t.onclick=function(){set(r.dataset.theme==="dark"?"light":"dark")};})();</script>
+</body>
+</html>
