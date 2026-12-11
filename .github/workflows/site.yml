@@ -1,0 +1,73 @@
+name: Build site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Add the site files
+        if: hashFiles('package.json') == '' && hashFiles('*.zip') != ''
+        run: |
+          set -euo pipefail
+          zip=$(ls -1 *.zip | head -1)
+          cp "$zip" /tmp/site.zip
+          echo "28bcefaf77a7b5797069bc026b68ec676a08fec6810b22ccb63e282eab5b4162  /tmp/site.zip" | sha256sum -c -
+          rm -rf /tmp/x && mkdir /tmp/x
+          unzip -q -o /tmp/site.zip -d /tmp/x
+          rm -rf /tmp/x/.github
+          test -f /tmp/x/package.json || { echo "::error::package.json missing in the archive"; exit 1; }
+          cp -a /tmp/x/. .
+          git rm -q "$zip"
+          git config user.name site
+          git config user.email site@users.noreply.github.com
+          git add -A
+          git diff --cached --quiet || git commit -m "Add site files"
+          git push origin HEAD
+
+      - uses: actions/setup-node@v4
+        if: hashFiles('package.json') != ''
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Build and check
+        if: hashFiles('package.json') != ''
+        run: |
+          set -euo pipefail
+          npm ci
+          npm run build
+          for f in index.html all.html search.html join.html 404.html add.html \
+                   history.html law.html accounting.html thanaweya.html \
+                   narmer.html mohamed-ali.html rent.html budget.html sitemap.xml robots.txt; do
+            test -s "_site/$f" || { echo "::error::missing _site/$f"; exit 1; }
+          done
+
+      - uses: actions/configure-pages@v5
+        if: hashFiles('package.json') != ''
+
+      - uses: actions/upload-pages-artifact@v3
+        if: hashFiles('package.json') != ''
+        with:
+          path: _site
+
+      - id: deploy
+        if: hashFiles('package.json') != ''
+        uses: actions/deploy-pages@v4
