@@ -1,0 +1,12 @@
+<body class="pg">
+<header><div class="top"><a class="logo" href="{{ root }}index.html">{{ site.name }}</a>
+<form class="sbox" action="{{ root }}search.html" method="get" role="search"><input id="q" name="q" type="search" placeholder="ابحث في بحر المعارف" autocomplete="off" aria-label="بحث"></form><button id="tg" type="button" aria-label="تبديل الوضع الليلي" title="الوضع الليلي">🌙</button></div></header>
+<div class="wrap">
+<aside id="side">
+<a href="{{ root }}index.html"{% if active == "home" %} class="on"{% endif %}>الصفحة الرئيسية</a>
+<a href="{{ root }}all.html"{% if active == "all" %} class="on"{% endif %}>كل المقالات</a>
+<h4>الأقسام</h4>
+{% for s in sections %}<a href="{{ root }}{{ s.id }}.html"{% if active == s.id %} class="on"{% endif %}>{{ s.name }}</a>
+{% endfor %}<h4>للكتّاب</h4>
+<a href="{{ root }}join.html"{% if active == "join" %} class="on"{% endif %}>انضم للكتّاب</a>
+</aside>

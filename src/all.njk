@@ -1,0 +1,16 @@
+---
+permalink: /all.html
+---
+{%- set active = "all" -%}
+{%- set title = "كل المقالات | " + site.name -%}
+{%- set description = "كل مقالات بحر المعارف في صفحة واحدة: التاريخ والقانون والمحاسبة، مع رابط مستقل لكل مقال." -%}
+{%- set canonical = site.baseUrl + "all.html" -%}
+{% include "head.njk" -%}
+{% include "header.njk" -%}
+<main id="app">
+<nav class="crumbs" aria-label="مسار التصفح"><a href="index.html">الرئيسية</a><span class="sep">›</span><span>كل المقالات</span></nav>
+<h1>كل المقالات</h1><div class="sub"><b>{{ collections.articles | length }}</b> مقالات منشورة حتى الآن.</div>
+{% set items = collections.articles %}{% include "items.njk" %}
+<h2>الأقسام</h2><div class="cards">{% include "cards.njk" %}</div>
+</main>
+{% include "page-end.njk" -%}

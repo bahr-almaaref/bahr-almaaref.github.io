@@ -1,0 +1,1 @@
+{% for s in sections %}{% set c = collections.articles | inSection(s.id) | length %}<a class="card {{ 'soon' if c == 0 else '' }}" style="--c:{{ s.color }}" href="{{ s.id }}.html"><div class="ic">{{ s.icon }}</div><h3>{{ s.name }}</h3><p>{{ s.short }}</p><b>{% if c == 0 %}قريبًا{% else %}{{ c }} مقال{% endif %}</b></a>{% endfor -%}

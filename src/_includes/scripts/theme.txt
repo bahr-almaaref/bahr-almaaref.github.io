@@ -1,0 +1,5 @@
+(function(){var r=document.documentElement,t=document.getElementById("tg");
+function set(x){r.dataset.theme=x;try{localStorage.setItem("th",x)}catch(o){}t.textContent=(x==="dark")?"\u2600\ufe0f":"\ud83c\udf19";t.title=(x==="dark")?"\u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u0646\u0647\u0627\u0631\u064a":"\u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u0644\u064a\u0644\u064a";}
+var s=null;try{s=localStorage.getItem("th")}catch(o){}
+set(s||(window.matchMedia&&matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light"));
+t.onclick=function(){set(r.dataset.theme==="dark"?"light":"dark")};})();

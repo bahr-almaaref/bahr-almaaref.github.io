@@ -1,0 +1,81 @@
+media:
+  input: public/uploads
+  output: /uploads
+
+content:
+  - name: articles
+    label: المقالات
+    type: collection
+    path: src/articles
+    filename: "{link}.md"
+    view:
+      primary: title
+      fields: [title, date, section]
+      default: { sort: date, order: desc }
+    fields:
+      - name: title
+        label: عنوان المقال
+        type: string
+        required: true
+      - name: link
+        label: لينك المقال (بالإنجليزية)
+        type: string
+        required: true
+        pattern: "^[a-z0-9-]+$"
+        description: "حروف إنجليزية صغيرة وأرقام وشرطة بس، من غير مسافات. مثال: narmer. ده اللي بيبقى آخر رابط الصفحة، ومينفعش يتكرر في مقالين."
+      - name: summary
+        label: ملخص قصير (بيظهر في القوائم)
+        type: text
+        required: true
+        description: "سطر واحد بس. بيظهر تحت عنوان المقال في صفحة كل المقالات وفي القسم."
+      - name: description
+        label: وصف لجوجل (اختياري)
+        type: text
+        description: "جملة أو جملتين بيظهروا في نتائج البحث في جوجل. لو سبتها فاضية، هنستخدم الملخص القصير."
+      - name: section
+        label: القسم
+        type: select
+        required: true
+        options:
+          values:
+            - { value: history, label: التاريخ }
+            - { value: law, label: القانون المبسّط }
+            - { value: accounting, label: المحاسبة }
+            - { value: thanaweya, label: الثانوية العامة }
+      - name: author
+        label: اسم الكاتب
+        type: string
+        default: فريق التحرير
+      - name: date
+        label: تاريخ آخر تحديث
+        type: date
+        required: true
+      - name: cover
+        label: صورة الغلاف (اختياري)
+        type: image
+        options:
+          extensions: [jpg, jpeg, png, webp]
+          maxsize: 3MB
+      - name: body
+        label: نص المقال
+        type: rich-text
+      - name: categories
+        label: تصنيفات (اختياري)
+        type: string
+        list: true
+        description: "كلمة أو كلمتين بيظهروا آخر المقال تحت كلمة تصنيفات."
+      - name: info
+        label: صندوق المعلومات (اختياري)
+        type: object
+        list: true
+        fields:
+          - { name: label, label: البند, type: string }
+          - { name: value, label: القيمة, type: string }
+      - name: sources
+        label: المصادر (اختياري)
+        type: text
+        list: true
+        description: "كل مصدر في سطر لوحده. لو مفيش مصادر، سيبها فاضية."
+      - name: order
+        type: number
+        hidden: true

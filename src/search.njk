@@ -1,0 +1,21 @@
+---
+permalink: /search.html
+---
+{%- set active = "" -%}
+{%- set title = "بحث | بحر المعارف" -%}
+{%- set description = "ابحث في مقالات بحر المعارف: التاريخ والقانون والمحاسبة، بكلمة واحدة أو أكثر." -%}
+{%- set canonical = "https://bahr-almaaref.github.io/search.html" -%}
+{%- set noindex = true -%}
+{%- set idx = collections.articles | searchIndex -%}
+{% include "head.njk" -%}
+{% include "header.njk" -%}
+<main id="app">
+<nav class="crumbs" aria-label="مسار التصفح"><a href="index.html">الرئيسية</a><span class="sep">›</span><span>بحث</span></nav>
+<h1 id="sh">نتائج البحث</h1>
+<noscript><div class="note">البحث يحتاج تشغيل جافاسكربت في المتصفح. يمكنك بدلًا من ذلك تصفح <a href="all.html">كل المقالات</a>.</div></noscript>
+<div id="res"></div>
+</main>
+<script>
+{{ js.search | replace("@@IDX@@", idx) | safe }}
+</script>
+{% include "page-end.njk" -%}

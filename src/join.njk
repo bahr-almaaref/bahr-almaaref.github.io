@@ -1,0 +1,46 @@
+---
+permalink: /join.html
+---
+{%- set active = "join" -%}
+{%- set title = "انضم للكتّاب | بحر المعارف" -%}
+{%- set description = "اكتب في بحر المعارف: ابعت طلب انضمام لكتّاب الموسوعة، ونراجع الطلب ونرد عليه." -%}
+{%- set canonical = "https://bahr-almaaref.github.io/join.html" -%}
+{% include "head.njk" -%}
+{% include "header.njk" -%}
+<main id="app">
+
+<nav class="crumbs" aria-label="مسار التصفح"><a href="index.html">الرئيسية</a><span class="sep">›</span><span>انضم للكتّاب</span></nav>
+<h1>انضم إلى كتّاب بحر المعارف</h1>
+<div class="sub">بحر المعارف موسوعة عربية مبسّطة. لو حابب تكتب فيها، ابعت طلبك، وكل طلب بنراجعه ونرد عليه.</div>
+
+<div class="box">
+<h3>ابعت طلبك</h3>
+<p><label for="j-name">اسمك</label><br><input id="j-name" type="text" style="width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px"></p>
+<p><label for="j-mail">بريدك الإلكتروني</label><br><input id="j-mail" type="email" spellcheck="false" style="width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px"><br><span class="sub">لو حابب نرد عليك بالإيميل. لو مش عايز، سيبه فاضي.</span></p>
+<p><label for="j-topic">عن أي موضوع تحب تكتب؟</label><br><textarea id="j-topic" rows="4" style="width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;line-height:1.8"></textarea><br><span class="sub">سطر أو سطرين: الموضوع، والقسم اللي يناسبه (تاريخ، قانون، محاسبة، أو غيرها).</span></p>
+<p><button type="button" class="btn" id="j-open">افتح الطلب على جيت هاب</button> <button type="button" class="btn ghost" id="j-copy">نسخ الطلب</button></p>
+<p id="j-msg" class="sub"></p>
+<noscript><div class="note">الصفحة دي محتاجة جافاسكربت عشان تجهّز نص الطلب. تقدر تفتح طلب جديد بنفسك من <a href="https://github.com/bahr-almaaref/bahr-almaaref.github.io/issues/new">هنا</a>.</div></noscript>
+</div>
+
+<div class="box">
+<h3>الطلب بيوصل فين؟</h3>
+<p>الطلب بيتحوّل إلى <b>Issue</b> في مستودع الموقع على جيت هاب، يعني بيوصل لصاحب الموقع في نفس المكان اللي بيدير منه الموقع، وعلى بريده كمان. مفيش تسجيل في أي خدمة تانية، ومفيش بيانات بتتخزن على الموقع.</p>
+<p class="note">عشان تبعت الطلب محتاج حساب جيت هاب مجاني. تقدر تعمله في دقيقة من <a href="https://github.com/signup" target="_blank" rel="noopener">github.com/signup</a>، وبعدها ارجع للصفحة دي. لو عندك حساب بالفعل، دوس على الزر وهتلاقي الطلب مكتوب، محتاج بس تدوس <b>Submit new issue</b>.</p>
+</div>
+
+<div class="box">
+<h3>وبعد ما تبعت؟</h3>
+<ol>
+<li>نراجع الطلب ونشوف هل الموضوع يناسب الموسوعة.</li>
+<li>لو مناسب، نرد عليك ونقولك تكتب إيه وبأي طول.</li>
+<li>تبعت المقال، ونراجعه، وننشره باسمك على صفحة مستقلة بلينك خاص بيه.</li>
+</ol>
+<p class="sub">بننشر اللي مكتوب بصياغة صاحبه، وله مصادر واضحة. المقالات المنسوخة من مواقع أو كتب مش بننشرها.</p>
+</div>
+
+</main>
+<script>
+{{ js.join | safe }}
+</script>
+{% include "page-end.njk" -%}

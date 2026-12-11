@@ -1,0 +1,57 @@
+{%- set atitle = title -%}
+{%- set sources = sources or [] -%}
+{%- set info = info or [] -%}
+{%- set categories = categories or [] -%}
+{%- set sec = sections | find("id", section) -%}
+{%- set url = site.baseUrl + link + ".html" -%}
+{%- set hasSrc = (sources | length) > 0 -%}
+{%- set parts = content | articleParts(hasSrc, "المصادر", "المحتويات") -%}
+{%- set related = collections.articles | relatedTo(link, 3) -%}
+{%- set dm = date | isoDate -%}
+{%- set kw = categories | join(", ") -%}
+{%- set title = atitle + " | " + site.name -%}
+{%- set canonical = url -%}
+{%- set ogType = "article" -%}
+{%- set active = section -%}
+{%- set ld = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": atitle,
+      "description": description,
+      "inLanguage": "ar",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": url },
+      "url": url,
+      "author": { "@type": "Person", "name": author },
+      "publisher": { "@type": "Organization", "name": site.name, "url": site.baseUrl },
+      "dateModified": dm,
+      "articleSection": sec.name,
+      "keywords": kw
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "الرئيسية", "item": site.baseUrl },
+        { "@type": "ListItem", "position": 2, "name": sec.name, "item": site.baseUrl + section + ".html" },
+        { "@type": "ListItem", "position": 3, "name": atitle, "item": url }
+      ]
+    }
+  ]
+} -%}
+{% include "head.njk" -%}
+{% include "header.njk" -%}
+<main id="app">
+<nav class="crumbs" aria-label="مسار التصفح"><a href="index.html">الرئيسية</a><span class="sep">›</span><a href="{{ section }}.html">{{ sec.name }}</a><span class="sep">›</span><span>{{ atitle }}</span></nav>
+<h1>{{ atitle }}</h1><div class="sub">من {{ site.name }}، الموسوعة العربية المبسّطة · القسم: <a href="{{ section }}.html">{{ sec.name }}</a></div>
+{% if cover %}<img class="cover" src="{{ cover }}" alt="{{ atitle }}">
+{% endif %}{% if info | length %}<div class="info"><span class="t">{{ atitle }}</span><table>{% for row in info %}<tr><th>{{ row.label }}</th><td>{{ row.value }}</td></tr>{% endfor %}</table></div>
+{% endif %}{{ parts.lead | safe }}
+{% if parts.toc %}{{ parts.toc | safe }}
+{% endif %}{{ parts.body | safe }}
+{% if hasSrc %}<h2 id="h{{ parts.heads }}">المصادر</h2><ul class="refs">{% for s in sources %}<li>{{ s | safe }}</li>{% endfor %}</ul>
+{% endif %}{% if categories | length %}<div class="cats"><b>تصنيفات:</b> {{ categories | join(" | ") }}</div>
+{% endif %}<div class="sub" style="margin-top:10px">كتبه: {{ author }} · آخر تحديث: {{ date | yearOf }}</div>
+{% if related %}<div class="box rel"><h3>مقالات أخرى</h3>{% for a in related %}<div class="li"><a href="{{ a.data.link }}.html">{{ a.data.title }}</a> <small>&mdash; {{ a.data.summary }}</small></div>{% endfor %}</div>
+{% endif %}</main>
+{% include "page-end.njk" -%}

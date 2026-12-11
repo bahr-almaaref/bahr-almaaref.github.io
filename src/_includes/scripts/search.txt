@@ -1,0 +1,13 @@
+(function(){
+var IDX=@@IDX@@;
+var q=(new URLSearchParams(location.search).get("q")||"").trim();
+var box=document.getElementById("q");if(box){box.value=q;}
+function norm(t){return (t||"").replace(/[\u064B-\u0652\u0640]/g,"").replace(/[\u0623\u0625\u0622]/g,"\u0627").replace(/\u0649/g,"\u064A").replace(/\u0629/g,"\u0647").toLowerCase();}
+var res=document.getElementById("res"),h=document.getElementById("sh");
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+if(!q){h.textContent="ابحث في بحر المعارف";res.innerHTML='<div class="sub">اكتب كلمة في مربع البحث بالأعلى.</div>'+IDX.map(function(a){return '<div class="li"><a href="'+a.u+'">'+esc(a.t)+'</a> <small>&mdash; '+esc(a.s)+'</small></div>';}).join("");return;}
+var nq=norm(q),r=IDX.filter(function(a){return norm(a.t+" "+a.s+" "+a.x).indexOf(nq)>-1;});
+h.textContent="نتائج البحث: "+q;
+document.title="بحث: "+q+" | بحر المعارف";
+res.innerHTML=r.length?r.map(function(a){return '<div class="li"><a href="'+a.u+'">'+esc(a.t)+'</a> <small>&mdash; '+esc(a.s)+'</small></div>';}).join(""):'<div class="note">لا توجد نتائج. جرّب كلمة أخرى، أو تصفح <a href="all.html">كل المقالات</a>.</div>';
+})();

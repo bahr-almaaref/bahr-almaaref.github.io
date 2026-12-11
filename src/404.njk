@@ -1,0 +1,20 @@
+---
+permalink: /404.html
+---
+{%- set active = "" -%}
+{%- set root = "/" -%}
+{%- set title = "الصفحة غير موجودة | بحر المعارف" -%}
+{%- set description = "الصفحة غير موجودة على بحر المعارف. جرّب من الصفحة الرئيسية أو من قائمة كل المقالات." -%}
+{%- set canonical = "https://bahr-almaaref.github.io/404.html" -%}
+{%- set noindex = true -%}
+{% include "head.njk" -%}
+{% include "header.njk" -%}
+<main id="app">
+<h1>الصفحة غير موجودة</h1>
+<p>الرابط الذي فتحته غير موجود على الموقع. يمكن أن يكون قديمًا أو مكتوبًا بخطأ.</p>
+<div class="box"><h3>جرّب من هنا</h3>
+<div class="li"><a href="/index.html">الصفحة الرئيسية</a></div>
+<div class="li"><a href="/all.html">كل المقالات</a></div>
+{% for a in collections.articles %}<div class="li"><a href="/{{ a.data.link }}.html">{{ a.data.title }}</a></div>{% endfor %}</div>
+</main>
+{% include "page-end.njk" -%}

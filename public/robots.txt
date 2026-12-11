@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /search.html
+Disallow: /add.html
+Disallow: /404.html
+
+Sitemap: https://bahr-almaaref.github.io/sitemap.xml

@@ -1,0 +1,42 @@
+---
+permalink: /index.html
+---
+{%- set active = "home" -%}
+{%- set title = site.title -%}
+{%- set description = site.description -%}
+{%- set canonical = site.baseUrl -%}
+{%- set n = collections.articles | length -%}
+{%- set ids = collections.articles | idsMap(sections) -%}
+{%- set ld = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": site.baseUrl + "#website",
+      "url": site.baseUrl,
+      "name": site.name,
+      "inLanguage": "ar",
+      "description": site.ldDescription
+    },
+    {
+      "@type": "Organization",
+      "@id": site.baseUrl + "#org",
+      "name": site.name,
+      "url": site.baseUrl
+    }
+  ]
+} -%}
+{% include "head.njk" -%}
+{% include "header.njk" -%}
+<main id="app">
+<div class="banner"><h1>مرحبًا بك في بحر المعارف</h1><div>موسوعة عربية مبسّطة تضم <b>{{ n }}</b> مقالات حاليًا، وتنمو مع كل مقال جديد.</div></div>
+<div class="grid"><div class="box"><h3>مقال مميز</h3><p><a href="narmer.html"><b>نعرمر</b></a>: ملك مصري قديم ارتبط اسمه بتوحيد مصر العليا والسفلى.</p></div>
+<div class="box"><h3>هل تعلم؟</h3><ul style="margin:0;padding-inline-start:20px"><li>أن توحيد مصر يُنسب إلى الملك <a href="narmer.html">نعرمر</a>؟</li><li>أن <a href="mohamed-ali.html">محمد علي</a> أرسل البعثات التعليمية إلى أوروبا؟</li></ul></div></div>
+<h2 style="margin-top:6px">الأقسام</h2><div class="cards">{% include "cards.njk" %}</div>
+<div class="box"><h3>أحدث المقالات</h3>{% set items = collections.articles | limit(6) %}{% include "items.njk" %}</div>
+<div class="box"><h3>كل الصفحات</h3><div class="li"><a href="all.html">كل المقالات</a> <small>&mdash; قائمة بكل ما نُشر على الموقع</small></div></div>
+</main>
+<script>
+{{ js.index | replace("@@IDS@@", ids) | safe }}
+</script>
+{% include "page-end.njk" -%}

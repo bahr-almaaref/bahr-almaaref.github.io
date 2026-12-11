@@ -1,0 +1,20 @@
+---
+pagination:
+  data: sections
+  size: 1
+  alias: sec
+permalink: "/{{ sec.id }}.html"
+---
+{%- set active = sec.id -%}
+{%- set title = sec.name + " | " + site.name -%}
+{%- set description = sec.description -%}
+{%- set canonical = site.baseUrl + sec.id + ".html" -%}
+{% include "head.njk" -%}
+{% include "header.njk" -%}
+<main id="app">
+<nav class="crumbs" aria-label="مسار التصفح"><a href="index.html">الرئيسية</a><span class="sep">›</span><span>{{ sec.name }}</span></nav>
+<h1>تصنيف: {{ sec.name }}</h1><div class="sub">{{ sec.short }}</div>
+{% set items = collections.articles | inSection(sec.id) %}{% if items | length %}{% include "items.njk" %}{% else %}{% if sec.note %}<div class="note">{{ sec.note | safe }}</div>
+{% else %}<div class="note">لا توجد مقالات في هذا القسم بعد. تصفح <a href="all.html">كل المقالات</a> المنشورة.</div>
+{% endif %}{% endif %}</main>
+{% include "page-end.njk" -%}
